@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { getMovies } from "@/services/movies";
-import ResultsContainer from "@/components/results/ResultsContainer";
+import { getMovies } from "@/features/movies/services/movies";
+import ResultsContainer from "@/features/recommendations/components/ResultsContainer";
 
 export const metadata: Metadata = {
   title: "MoodCiné — Tes recommandations du soir",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
+import Navbar from "@/features/site/components/Navbar";
+import Footer from "@/features/site/components/Footer";
 
 export const metadata: Metadata = {
   title: "MoodCiné — À propos du développeur",
@@ -320,12 +320,12 @@ export default function AboutPage() {
                 Étudiant passionné par le code.
               </h2>
               <p className="text-zinc-400 text-sm sm:text-base leading-relaxed mb-4">
-                Je suis en 2e année de Bachelier en Sciences Informatiques à l'Université de Namur.
-                J'aime construire des projets concrets qui mêlent logique, design et expérience utilisateur.
+                Je suis en 2e année de Bachelier en Sciences Informatiques à l&apos;Université de Namur.
+                J&apos;aime construire des projets concrets qui mêlent logique, design et expérience utilisateur.
               </p>
               <p className="text-zinc-500 text-sm leading-relaxed">
-                Mon parcours combine les fondamentaux de l'algorithmique avec des projets web full-stack modernes.
-                Je suis toujours en train d'apprendre quelque chose de nouveau.
+                Mon parcours combine les fondamentaux de l&apos;algorithmique avec des projets web full-stack modernes.
+                Je suis toujours en train d&apos;apprendre quelque chose de nouveau.
               </p>
             </div>
 
@@ -334,15 +334,15 @@ export default function AboutPage() {
               <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-500/40 to-transparent" />
               <p className="section-label mb-4">Le projet</p>
               <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight mb-4">
-                Pourquoi j'ai créé{" "}
+                Pourquoi j&apos;ai créé{" "}
                 <span className="gradient-text">MoodCiné</span> ?
               </h2>
               <p className="text-zinc-400 text-sm sm:text-base leading-relaxed mb-4">
-                J'avais envie de créer une vraie app full-stack du début à la fin — pas juste un tutoriel.
-                L'idée : recommander des films selon l'humeur du moment, une approche plus humaine que les algorithmes classiques.
+                J&apos;avais envie de créer une vraie app full-stack du début à la fin — pas juste un tutoriel.
+                L&apos;idée : recommander des films selon l&apos;humeur du moment, une approche plus humaine que les algorithmes classiques.
               </p>
               <p className="text-zinc-500 text-sm leading-relaxed">
-                MoodCiné m'a permis de maîtriser Next.js, TypeScript, Tailwind CSS, Supabase et Framer Motion
+                MoodCiné m&apos;a permis de maîtriser Next.js, TypeScript, Tailwind CSS, Supabase et Framer Motion
                 dans un contexte réaliste — architecture propre, base de données, panel admin, design premium.
               </p>
             </div>
@@ -563,7 +563,7 @@ export default function AboutPage() {
           <div className="max-w-3xl mx-auto text-center">
             <div className="relative inline-block">
               <p className="text-amber-400/30 text-[80px] sm:text-[100px] font-black leading-none select-none absolute -top-6 left-1/2 -translate-x-1/2">
-                "
+                &quot;
               </p>
               <blockquote className="relative text-2xl sm:text-3xl md:text-4xl font-black text-white tracking-tight leading-tight pt-8">
                 It&apos;s a long road{" "}

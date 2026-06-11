@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { addMovie } from "@/services/movies";
-import { MOVIES } from "@/data/movies";
+import { addMovie } from "@/features/movies/services/movies";
+import { MOVIES } from "@/features/movies/data/movies";
 
 // POST /api/admin/seed — insère les 20 films locaux dans Supabase
 // À n'utiliser qu'une seule fois pour initialiser la base de données

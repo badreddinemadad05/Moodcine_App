@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { deleteMovie, updateMovie } from "@/services/movies";
-import type { MovieInsert } from "@/services/movies";
+import { deleteMovie, updateMovie } from "@/features/movies/services/movies";
+import type { MovieInsert } from "@/features/movies/services/movies";
 
 // DELETE /api/movies/[id] — supprime un film
 export async function DELETE(

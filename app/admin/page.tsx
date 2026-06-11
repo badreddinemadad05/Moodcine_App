@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getMovies } from "@/services/movies";
-import AdminMovieList from "@/components/admin/AdminMovieList";
+import { getMovies } from "@/features/movies/services/movies";
+import AdminMovieList from "@/features/admin/components/AdminMovieList";
 
 export const metadata: Metadata = {
   title: "Admin — MoodCiné",
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default async function AdminPage() {
   // Récupère tous les films (actifs + inactifs) pour l'admin
-  let movies = await getMovies(true).catch(() => []);
+  const movies = await getMovies(true).catch(() => []);
 
   return (
     <div className="min-h-screen bg-zinc-950">

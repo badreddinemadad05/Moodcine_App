@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { getMovies, addMovie } from "@/services/movies";
-import type { MovieInsert } from "@/services/movies";
+import { getMovies, addMovie } from "@/features/movies/services/movies";
+import type { MovieInsert } from "@/features/movies/services/movies";
 
 // GET /api/movies — liste de tous les films (actifs ou tous)
 export async function GET(request: Request) {

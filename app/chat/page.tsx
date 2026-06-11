@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import ChatContainer from "@/components/chat/ChatContainer";
+import ChatContainer from "@/features/chat/components/ChatContainer";
 
 export const metadata: Metadata = {
   title: "MoodCiné — Trouve ton film du soir",
